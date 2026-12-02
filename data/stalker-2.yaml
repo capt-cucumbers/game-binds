@@ -1,0 +1,261 @@
+game: "S.T.A.L.K.E.R. 2"
+updated: 2026-08-19
+
+devices:
+  - name: Keyboard / Mouse
+    sections:
+      camera_controls:
+        - action: Up
+          default: NA
+        - action: Down
+          default: NA
+        - action: Left
+          default: "1"
+        - action: Right
+          default: "3"
+
+      movement:
+        - action: Walk forward
+          default: W
+        - action: Walk backward
+          default: S
+        - action: Strafe right
+          default: D
+        - action: Strafe left
+          default: A
+        - action: Sprint
+          default: LShift
+        - action: Crouch
+          default: LCtrl
+        - action: Jump
+          default: Space
+        - action: Walk
+          default: X
+        - action: Lean left
+          default: Z
+        - action: Lean right
+          default: C
+
+      combat_and_exploration:
+        - action: Fire
+          default: M1
+        - action: Reload
+          default: R
+        - action: Change ammo type
+          default: N / M4
+        - action: Change firing mode
+          default: B / 0
+        - action: Underbarrel grenade launcher
+          default: B / 0
+        - action: Immersive mode
+          default: "="
+        - action: Aim
+          default: M2
+        - action: Hold breath
+          default: LShift
+        - action: Change aiming method
+          default: LAlt
+        - action: Stealth kill
+          default: V
+        - action: Throw grenade / bolt hard
+          default: M1
+        - action: Throw grenade / bolt gently
+          default: M2
+        - action: Standard knife attach / stealth kill
+          default: M1
+        - action: Heavy knife attach / stealth kill
+          default: M2
+        - action: Interact
+          default: F
+        - action: Jump off the ladder
+          default: Space
+        - action: Slide down the ladder
+          default: LShift
+
+      game:
+        - action: Knife
+          default: "1"
+        - action: Handgun
+          default: "2"
+        - action: Primary weapon
+          default: "3"
+        - action: Secondary weapon
+          default: "4"
+        - action: Grenade
+          default: "5"
+        - action: Choose next weapon
+          default: Scroll Up
+        - action: Choose previous weapon
+          default: Scroll Down
+        - action: Bolt
+          default: "6"
+        - action: Detector
+          default: "7"
+        - action: Flashlight
+          default: L / M3
+        - action: NVG Activation
+          default: L / M3
+        - action: Show HUD
+          default: R
+
+      weapon_upgrade_menu:
+        - action: Open weapon upgrade menu
+          default: T
+        - action: Move one slot up
+          default: "1"
+        - action: Move one slot down
+          default: "3"
+        - action: Move one slot left
+          default: "2"
+        - action: Move one slot right
+          default: "4"
+        - action: Remove all weapon upgrades
+          default: F
+
+      radial_menu:
+        - action: Open radial menu
+          default: TAB
+        - action: Select flashlight
+          default: E
+        - action: Select Detector
+          default: Q
+        - action: Empty hands
+          default: Z
+        - action: Pick the guitar
+          default: G
+        - action: Change ammo / grenade type
+          default: N / M4
+        - action: Change firing mode
+          default: B
+        - action: Underbarrel grenade launcher
+          default: C
+        - action: NVG Activation
+          default: R
+
+      inventory:
+        - action: Open inventory
+          default: I
+        - action: Close inventory
+          default: I
+        - action: Drop item
+          default: D
+        - action: Sort inventory
+          default: S
+        - action: Show / hide item details
+          default: Q
+        - action: Show / hide equipment window
+          default: E
+        - action: Show / hide item comparison
+          default: A
+        - action: Swap compared items
+          default: LShift
+        - action: Take all items
+          default: R
+
+      interact:
+        - action: Take / put down last used item
+          default: H
+        - action: Quick access slot 1
+          default: Q
+        - action: Quick access slot 2
+          default: NA
+        - action: Quick access slot 3
+          default: E
+        - action: Quick access slot 4
+          default: NA
+
+      separate_stacks:
+        - action: Confirm separation
+          default: E
+        - action: Cancel separation
+          default: Q
+        - action: Select all items
+          default: F
+        - action: Select fewer items
+          default: A
+        - action: Select more items
+          default: D
+
+      pda:
+        - action: Open PDA
+          default: P
+        - action: Open map
+          default: M
+        - action: Open journal
+          default: J
+        - action: Open upgrades
+          default: U
+        - action: Open notes
+          default: K
+        - action: Show target on map
+          default: M
+
+      map:
+        - action: Scroll map up
+          default: W
+        - action: Scroll map down
+          default: S
+        - action: Scroll map right
+          default: D
+        - action: Scroll map left
+          default: A
+        - action: Zoom in
+          default: Scroll up
+        - action: Zoom out
+          default: Scroll down
+        - action: Center map on player
+          default: V
+        - action: Player marker menu
+          default: TAB
+        - action: Set custom marker
+          default: M2
+        - action: Delete last custom marker
+          default: R
+
+      dialogue:
+        - action: Trade
+          default: E
+        - action: Upgrade weapons
+          default: Q
+
+    configs:
+      - name: 5-Button Mouse
+        sections:
+          movement:
+            - action: Walk
+              remap: Caps
+          combat_and_exploration:
+            - action: Stealth kill
+              remap: M3
+            - action: Interact
+              remap: E
+          game:
+            - action: Knife
+              remap: "5"
+            - action: Handgun
+              remap: "3"
+            - action: Primary weapon
+              remap: "1"
+            - action: Secondary weapon
+              remap: "2"
+            - action: Grenade
+              remap: "4"
+            - action: Bolt
+              remap: F
+            - action: Detector
+              remap: V
+            - action: Flashlight
+              remap: X
+            - action: NVG Activation
+              remap: X
+          radial_menu:
+            - action: Open radial menu
+              remap: M5
+          inventory:
+            - action: Open inventory
+              remap: "~"
+            - action: Close inventory
+              remap: "~"
+          pda:
+            - action: Open PDA
+              remap: TAB

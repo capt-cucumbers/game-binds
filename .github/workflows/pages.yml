@@ -1,0 +1,48 @@
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/configure-pages@v5
+
+      - name: Build stlite bundle
+        run: |
+          # Stage only the files the app needs (skip env/, .venv/, tests/, ...).
+          mkdir -p stlite-src/src/game_binds stlite-src/data dist
+          cp src/game_binds/app.py stlite-src/src/game_binds/app.py
+          cp data/*.yaml stlite-src/data/
+          # stlite ships its own streamlit runtime; only extra deps go here.
+          printf 'pyyaml\n' > stlite-src/requirements.txt
+          npx --yes @stlite/cli html stlite-src --entrypoint src/game_binds/app.py -o dist/index.html
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,133 @@
+game: "DOOM: The Dark Ages"
+updated: 2026-08-19
+
+devices:
+  - name: Keyboard / Mouse
+    sections:
+      movement:
+        - action: Move Forward
+          default: W
+        - action: Move Backward
+          default: S
+        - action: Move Left (Strafe Left)
+          default: A
+        - action: Move Right (Strafe Right)
+          default: D
+        - action: Jump
+          default: Space
+        - action: Sprint
+          default: LShift
+
+      combat:
+        - action: Shoot Gun (Primary Attack)
+          default: M1
+        - action: Shield Block (Secondary Attack)
+          default: M2
+        - action: Shield Throw
+          default: R / M3
+        - action: Melee Weapon
+          default: E / M4
+        - action: Switch Class Weapon
+          default: F
+        - action: Weapon Quick Switch
+          default: Q
+        - action: Next Weapon
+          default: Scroll Up
+        - action: Previous Weapon
+          default: Scroll Down
+        - action: Next Melee Weapon
+          default: C
+        - action: Previous Melee Weapon
+          default: NA
+        - action: Next Shield Rune
+          default: Z
+        - action: Previous Shield Rune
+          default: NA
+
+      chain_spear:
+        - action: Slash
+          default: R / M3
+        - action: Meat Hook / Spear Ready
+          default: M2
+        - action: Stab
+          default: G M5
+        - action: Slam
+          default: LShift
+        - action: Dash
+          default: LCtrl
+
+      weapons:
+        - action: Shotgun
+          default: "1"
+        - action: Rail Spike
+          default: "2"
+        - action: Plasma Rifle
+          default: "3"
+        - action: Skullcrusher
+          default: "4"
+        - action: Reaver
+          default: "5"
+        - action: Launcher
+          default: "6"
+        - action: BFC
+          default: V
+
+      misc:
+        - action: Use
+          default: G / M5
+        - action: Dossier
+          default: TAB
+        - action: Objective Ping
+          default: H
+        - action: Magnify
+          default: B
+        - action: Switch Off-hand Weapon
+          default: T
+        - action: Next Melee Weapon
+          default: C
+        - action: Next Shield Rune
+          default: Z
+
+    configs:
+      - name: 5-Button Mouse
+        notes:
+          - No Reload — Map R to Next Shield Rune
+          - No Crouch — Map LCtrl to Slam
+          - No Quick Weapon — Map to Switch Off-hand Weapon
+          - Sprint and Dash — Both mapped to LShift
+          - Melee and Use — Both mapped to M4
+        sections:
+          combat:
+            - action: Shield Throw
+              remap: LAlt
+            - action: Melee Weapon
+              remap: M4
+            - action: Switch Class Weapon
+              remap: Q
+            - action: Weapon Quick Switch
+              remap: M5
+            - action: Next Shield Rune
+              remap: R
+          chain_spear:
+            - action: Slash
+              remap: M2
+            - action: Meat Hook / Spear Ready
+              remap: LAlt
+            - action: Stab
+              remap: E
+            - action: Slam
+              remap: LCtrl
+            - action: Dash
+              remap: LShift
+          weapons:
+            - action: BFC
+              remap: 7 / V
+          misc:
+            - action: Use
+              remap: G / M4
+            - action: Objective Ping
+              remap: H / M3
+            - action: Switch Off-hand Weapon
+              remap: F
+            - action: Next Shield Rune
+              remap: R

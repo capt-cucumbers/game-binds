@@ -1,0 +1,180 @@
+game: Destiny 2
+updated: 2026-08-19
+
+devices:
+  - name: Keyboard / Mouse
+    sections:
+      common:
+        - action: Move Forward
+          default: W
+        - action: Move Left
+          default: A
+        - action: Move Backward
+          default: S
+        - action: Move Right
+          default: D
+        - action: Finisher / Play Highlight
+          default: G
+        - action: Emote 1 / Vehicle Trick 1
+          default: Up
+        - action: Emote 2 / Vehicle Trick 2
+          default: Down
+        - action: Emote 3 / Vehicle Trick 3
+          default: Left
+        - action: Emote 4 / Vehicle Trick 4
+          default: Right
+        - action: Push-To-Talk
+          default: T
+        - action: Return to Orbit / Abort Activity
+          default: O
+
+      character:
+        - action: Fire
+          default: M1
+        - action: Reload
+          default: R
+        - action: Auto Melee
+          default: C
+        - action: Charged Melee
+          default: NA
+        - action: Uncharged Melee
+          default: NA
+        - action: Hold Zoom
+          default: M2
+        - action: Toggle Zoom
+          default: NA
+        - action: Light Attack
+          default: M1
+        - action: Heavy Attack
+          default: M2
+        - action: Block
+          default: C
+        - action: Jump
+          default: Space
+        - action: Hold Sprint
+          default: NA
+        - action: Toggle Sprint
+          default: Shift
+        - action: Hold Crouch
+          default: NA
+        - action: Toggle Crouch
+          default: LCtrl
+        - action: Class Ability
+          default: V
+        - action: Air Move
+          default: X
+        - action: Interact
+          default: E
+        - action: Grenade
+          default: Q
+        - action: Super
+          default: F
+        - action: Breakout
+          default: V
+        - action: Transcendence Ability
+          default: B
+        - action: Switch to Kinetic Weapon
+          default: "1"
+        - action: Switch to Energy Weapon
+          default: "2"
+        - action: Switch to Power Weapon
+          default: "3"
+        - action: Switch Weapon
+          default: "~"
+        - action: Next Weapon
+          default: Scroll Up
+        - action: Previous Weapon
+          default: Scroll Down
+        - action: Tactical Ability
+          default: Z
+
+      vehicle:
+        - action: Primary Weapon Fire
+          default: M1
+        - action: Secondary Weapon Fire
+          default: Q / C
+        - action: Zoom
+          default: M2
+        - action: Boost
+          default: M2
+        - action: Brake
+          default: LShift
+        - action: Exit Vehicle
+          default: E
+        - action: Vehicle Jump
+          default: Space
+        - action: Dodge Left
+          default: O
+        - action: Dodge Right
+          default: P
+        - action: Heavy Dodge
+          default: V
+        - action: Vehicle Horn
+          default: F
+
+      ui_shortcuts:
+        - action: Show / Hide Text Chat
+          default: L
+        - action: Deploy Ghost
+          default: Tab
+        - action: Open Director / New Quest Details
+          default: M
+        - action: Open Director - Destinations
+          default: NA
+        - action: Open Director - Map
+          default: NA
+        - action: Open Director - Quests
+          default: NA
+        - action: Open Director - Roster
+          default: U
+        - action: Open Director - Seasons
+          default: NA
+        - action: Open Start Menu - Clans
+          default: NA
+        - action: Open Start Menu - Collections
+          default: NA
+        - action: Open Start Menu - Journey
+          default: NA
+        - action: Open Start Menu - Character
+          default: I
+        - action: Open Start Menu - Inventory
+          default: NA
+        - action: Open Start Menu - Settings
+          default: NA
+
+    configs:
+      - name: 5-Button Mouse
+        sections:
+          common:
+            - action: Finisher / Play Highlight
+              remap: M5
+          character:
+            - action: Auto Melee
+              remap: M4
+            - action: Class Ability
+              remap: Q
+            - action: Grenade
+              remap: F
+            - action: Super
+              remap: LAlt
+            - action: Transcendence Ability
+              remap: Z
+            - action: Switch Weapon
+              remap: "4"
+            - action: Tactical Ability
+              remap: "~"
+          vehicle:
+            - action: Secondary Weapon Fire
+              remap: M4
+            - action: Boost
+              remap: LShift
+            - action: Brake
+              remap: LCtrl
+            - action: Exit Vehicle
+              remap: G
+            - action: Dodge Left
+              remap: Q
+            - action: Dodge Right
+              remap: E
+            - action: Heavy Dodge
+              remap: C

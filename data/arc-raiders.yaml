@@ -1,0 +1,114 @@
+game: Arc Raiders
+updated: 2026-08-19
+
+devices:
+  - name: Keyboard / Mouse
+    sections:
+      controls:
+        - action: Move Forward
+          default: W
+        - action: Move Backward
+          default: S
+        - action: Move Left
+          default: A
+        - action: Move Right
+          default: D
+        - action: Fire / Throw / Deploy
+          default: M1
+        - action: Aim (Hold)
+          default: M2
+        - action: Aim (Toggle)
+          default: NA
+        - action: Jump
+          default: Space
+        - action: Sprint (Hold)
+          default: LShift
+        - action: Sprint (Toggle)
+          default: NA
+        - action: Crouch (Hold)
+          default: LCtrl
+        - action: Crouch (Toggle)
+          default: C
+        - action: Dodge Roll
+          default: LAlt
+        - action: Walk (Hold)
+          default: NA
+        - action: Walk (Toggle)
+          default: V
+        - action: Interact
+          default: E
+        - action: Reload Weapon
+          default: R
+        - action: Shoulder Swap
+          default: X
+        - action: Weapon 1
+          default: "1"
+        - action: Weapon 2
+          default: "2"
+        - action: Melee Weapon
+          default: "3"
+        - action: Unarmed
+          default: H
+        - action: Next Weapon
+          default: Scroll Up
+        - action: Previous Weapon
+          default: Scroll Down
+        - action: Items
+          default: Q
+        - action: Quick Use Slot 1
+          default: "3"
+        - action: Quick Use Slot 2
+          default: "4"
+        - action: Quick Use Slot 3
+          default: "5"
+        - action: Quick Use Slot 4
+          default: "6"
+        - action: Flashlight
+          default: F
+        - action: Access Inventory
+          default: TAB
+        - action: Map
+          default: M
+        - action: Ping
+          default: M3
+        - action: Emote
+          default: G
+        - action: Push To Talk
+          default: H
+        - action: Push To Talk (Proximity Voice Chat)
+          default: B
+        - action: Ping Heard By (Toggle) / Emote Loudness (Toggle)
+          default: K
+        - action: Firearm Bash
+          default: B
+
+    configs:
+      - name: 5-Button Mouse
+        sections:
+          controls:
+            - action: Sprint (Hold)
+              remap: NA
+            - action: Sprint (Toggle)
+              remap: LShift
+            - action: Crouch (Toggle)
+              remap: NA
+            - action: Walk (Hold)
+              remap: Caps Lock
+            - action: Walk (Toggle)
+              remap: NA
+            - action: Shoulder Swap
+              remap: M4
+            - action: Melee Weapon
+              remap: Q
+            - action: Unarmed
+              remap: Z
+            - action: Items
+              remap: M5
+            - action: Push To Talk
+              remap: T
+            - action: Push To Talk (Proximity Voice Chat)
+              remap: Y
+            - action: Ping Heard By (Toggle) / Emote Loudness (Toggle)
+              remap: H
+            - action: Firearm Bash
+              remap: C

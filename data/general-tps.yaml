@@ -1,0 +1,97 @@
+game: General TPS
+updated: 2026-11-27
+
+devices:
+  - name: Keyboard / Mouse
+    sections:
+      movement:
+        - action: Move Forward
+          default: W
+        - action: Move Backward
+          default: S
+        - action: Move Left
+          default: A
+        - action: Move Right
+          default: D
+        - action: Jump
+          default: Space
+        - action: Dodge Roll
+          default: LAlt
+        - action: Walk + Prone (Hold)
+          default: Caps
+        - action: Dash + Sprint (Hold)
+          default: LShift
+        - action: Slide + Crouch (Hold)
+          default: LCtrl
+
+      combat:
+        - action: Attack 1
+          default: M1
+        - action: Attack 2 / ADS
+          default: M2
+        - action: Quick Attack / Quick Item / Switch Attack Mode
+          default: Q
+        - action: Shoulder Swap
+          default: M4
+        - action: Reload
+          default: R
+        - action: Melee
+          default: C
+        - action: Grenade
+          default: F
+        - action: Special 1
+          default: V
+        - action: Weapon 1
+          default: "1"
+        - action: Weapon 2
+          default: "2"
+        - action: Weapon 3
+          default: "3"
+        - action: Weapon 4 / Switch Weapon
+          default: "4"
+        - action: Switch Weapon + Weapon Wheel (Hold) / Special 2
+          default: M5
+        - action: Next Weapon
+          default: Scroll Up
+        - action: Previous Weapon
+          default: Scroll Down
+        - action: Tactical 1
+          default: Z
+        - action: Tactical 2
+          default: X
+
+      vehicle:
+        - action: Attack 1
+          default: M1
+        - action: Attack 2 / ADS
+          default: M2
+        - action: Special 1
+          default: M4
+        - action: Special 2
+          default: M5
+        - action: Special 3
+          default: LAlt
+
+      misc:
+        - action: Interact
+          default: E
+        - action: Ping
+          default: M3
+        - action: Map / Objective
+          default: TAB
+        - action: Inventory
+          default: "~"
+
+      social:
+        - action: Push-to-Talk
+          default: T
+        - action: Push-to-Talk (Proximity)
+          default: Y
+        - action: Emote 1
+          default: Up
+        - action: Emote 2
+          default: Down
+        - action: Emote 3
+          default: Left
+        - action: Emote 4
+          default: Right

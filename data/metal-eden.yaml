@@ -1,0 +1,86 @@
+game: METAL EDEN
+updated: 2026-08-19
+
+devices:
+  - name: Keyboard / Mouse
+    sections:
+      android_mode:
+        - action: Move Forward
+          default: W
+        - action: Move Backwards
+          default: S
+        - action: Move Left
+          default: A
+        - action: Move Right
+          default: D
+        - action: Jump / Jet Pack (Hold)
+          default: Space
+        - action: Dash / Hover (Hold)
+          default: LShift
+        - action: Use Gravity Hand
+          default: E
+        - action: Slow Motion
+          default: F
+        - action: Show Objective
+          default: Tab
+        - action: Show Upgrades
+          default: J
+        - action: Weapon Wheel (Hold)
+          default: C
+        - action: Weapon Quick Swap
+          default: Z
+        - action: Fire
+          default: M1
+        - action: Alternate Fire
+          default: M2
+        - action: Melee
+          default: F
+        - action: Reload
+          default: R
+        - action: Cycle Weapons Up
+          default: Scroll Up
+        - action: Cycle Weapons Down
+          default: Scroll Down
+        - action: Throw Grenade
+          default: G
+        - action: Auto Pistol
+          default: "1"
+        - action: Pistol
+          default: "2"
+        - action: Shotgun
+          default: "3"
+        - action: Plasma Rifle
+          default: "4"
+        - action: SMG
+          default: "5"
+        - action: Grenade Launcher
+          default: "6"
+        - action: Lightning Gun
+          default: C
+
+      ball_mode:
+        - action: Ball Mode
+          default: LCtrl
+        - action: Boost
+          default: Shift
+        - action: Lightning Attack / Charge
+          default: M1
+        - action: Homing Missiles
+          default: M2
+
+    configs:
+      - name: 5-Button Mouse
+        sections:
+          android_mode:
+            - action: Use Gravity Hand
+              remap: LAlt
+            - action: Slow Motion
+              remap: E
+            - action: Weapon Wheel (Hold)
+              remap: M5
+            - action: Weapon Quick Swap
+              remap: Q
+            - action: Melee
+              remap: M4
+            - action: Throw Grenade
+              remap: F

@@ -1,0 +1,219 @@
+game: Path of Exile 2
+updated: 2026-11-14
+
+devices:
+  - name: Keyboard / Mouse
+    sections:
+      movement:
+        - action: Move Up
+          default: W
+        - action: Move Left
+          default: A
+        - action: Move Down
+          default: S
+        - action: Move Right
+          default: D
+        - action: Dodge/Sprint
+          default: Space
+        - action: Dodge Only
+          default: Space
+
+      combat:
+        - action: Use Flask In Slot 1
+          default: "1"
+        - action: Use Flask In Slot 2
+          default: "2"
+        - action: Use Temp Bound Skill 1
+          default: "6"
+        - action: Use Temp Bound Skill 2
+          default: "7"
+        - action: Use Bound Skill 1
+          default: M1
+        - action: Use Bound Skill 2
+          default: M3
+        - action: Use Bound Skill 3
+          default: M2
+        - action: Use Bound Skill 4
+          default: Q
+        - action: Use Bound Skill 5
+          default: W
+        - action: Use Bound Skill 6
+          default: E
+        - action: Use Bound Skill 7
+          default: R
+        - action: Use Bound Skill 8
+          default: T
+        - action: Use Bound Skill 9
+          default: LCtrl+Q
+        - action: Use Bound Skill 10
+          default: LCtrl+E
+        - action: Use Bound Skill 11
+          default: LCtrl+R
+        - action: Use Bound Skill 12
+          default: LCtrl+T
+        - action: Use Bound Skill 13
+          default: LCtrl+F
+        - action: Attack In Place
+          default: LShift
+        - action: Toggle Skill Set
+          default: LCtrl
+        - action: Weapon Swap
+          default: X
+        - action: Direct Minions
+          default: "'"
+        - action: Detonate Mines
+          default: D
+
+      items:
+        - action: Highlight Items and Objects
+          default: LAlt
+        - action: Toggle Highlighting
+          default: Z
+        - action: Item Pickup Key
+          default: LCtrl+Z
+        - action: Show Advanced Item Descriptions
+          default: LAlt
+        - action: Compare Item Descriptions
+          default: LShift
+
+      interface:
+        - action: Chat
+          default: Enter
+        - action: Overlay Map
+          default: TAB
+        - action: Options
+          default: O
+        - action: Character Screen
+          default: C
+        - action: Inventory
+          default: I
+        - action: Skills Panel
+          default: G
+        - action: Passive Skill Tree
+          default: P
+        - action: Atlas Skill Tree
+          default: LCtrl+U
+        - action: World Screen
+          default: U
+        - action: Social Screen
+          default: J
+        - action: Ladder Screen
+          default: L
+        - action: Challenges & Achievements
+          default: H
+        - action: Cosmetics
+          default: K
+        - action: Microtransaction List
+          default: N
+        - action: Microtransaction Shop
+          default: M
+        - action: Market Panel
+          default: "/"
+        - action: Events
+          default: B
+        - action: Open Runeshape Tome
+          default: B
+        - action: League Interface
+          default: V
+        - action: League Panel
+          default: "'"
+        - action: Close All User Interface
+          default: Space
+
+      misc:
+        - action: Create A Portal
+          default: NA
+        - action: End Delirium Encounter
+          default: NA
+        - action: Quick Allocate Strength
+          default: NA
+        - action: Quick Allocate Dexterity
+          default: NA
+        - action: Quick Allocate Intelligence
+          default: NA
+        - action: Zoom The Camera In
+          default: Page Up
+        - action: Zoom The Camera Out
+          default: Page Down
+        - action: Take A Screenshot
+          default: F8
+        - action: Toggle Performance Metrics
+          default: F1
+
+    configs:
+      - name: 5-Button Mouse
+        notes:
+          - Input Method set to WASD
+          - Aiming Mode set to Target Cursor in WASD Only
+          - Cursor Tracking set to Always Update in WASD Only
+          - Assumes you prefer to keep Item Highlighting always toggled
+        sections:
+          movement:
+            - action: Dodge/Sprint
+              remap: LShift
+
+          combat:
+            - action: Use Flask In Slot 1
+              remap: M4
+            - action: Use Flask In Slot 2
+              remap: M5
+            - action: Use Temp Bound Skill 1
+              remap: LCtrl+M4
+            - action: Use Temp Bound Skill 2
+              remap: LCtrl+M5
+            - action: Use Bound Skill 2
+              remap: M2
+            - action: Use Bound Skill 3
+              remap: Q
+            - action: Use Bound Skill 4
+              remap: E
+            - action: Use Bound Skill 5
+              remap: R
+            - action: Use Bound Skill 6
+              remap: F
+            - action: Use Bound Skill 7
+              remap: LCtrl+M1
+            - action: Use Bound Skill 8
+              remap: LCtrl+M2
+            - action: Use Bound Skill 12
+              remap: LCtrl+F
+            - action: Use Bound Skill 13
+              remap: LCtrl+C
+            - action: Attack In Place
+              remap: NA
+            - action: Weapon Swap
+              remap: C
+            - action: Direct Minions
+              remap: LCtrl+M4
+            - action: Detonate Mines
+              remap: LCtrl+M5
+
+          items:
+            - action: Highlight Items and Objects
+              remap: Z
+            - action: Toggle Highlighting
+              remap: LAlt+Z
+
+          interface:
+            - action: Character Screen
+              remap: LAlt+~
+            - action: Inventory
+              remap: "~"
+            - action: Atlas Skill Tree
+              remap: LCtrl+P
+            - action: World Screen
+              remap: M
+            - action: Microtransaction List
+              remap: LCtrl+N
+            - action: Microtransaction Shop
+              remap: N
+            - action: Events
+              remap: NA
+            - action: League Panel
+              remap: LCtrl+V
+            - action: Close All User Interface
+              remap: NA
+
+          misc:
+            - action: Create A Portal
+              remap: X

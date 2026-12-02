@@ -1,0 +1,9 @@
+[project]
+name = "Game Binds"
+package = "game_binds"
+venv = "env"
+default = "web"
+elevate = false
+
+[commands]
+web = { cmd = ["streamlit", "run", "src/game_binds/app.py"], description = "Launch the Streamlit UI" }

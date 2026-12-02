@@ -1,0 +1,153 @@
+game: Borderlands 4
+updated: 2026-08-19
+
+devices:
+  - name: Keyboard / Mouse
+    sections:
+      movement:
+        - action: Move Forward
+          default: W
+        - action: Move Left
+          default: A
+        - action: Move Back
+          default: S
+        - action: Move Right
+          default: D
+        - action: Jump / Glide
+          default: Space
+        - action: Sprint / Dash
+          default: LShift
+        - action: Crouch / Slide / Ground Slam
+          default: LCtrl
+
+      combat:
+        - action: Use Ordnance
+          default: G
+        - action: Repkit
+          default: T
+        - action: Fire Gun
+          default: M1
+        - action: Aim Down Sights (ADS)
+          default: M2
+        - action: Reload
+          default: R
+        - action: Change Gun Mode
+          default: C
+        - action: Melee / Grapple
+          default: V
+        - action: Action Skill
+          default: F
+        - action: Previous Gun
+          default: Scroll Up
+        - action: Next Gun
+          default: Scroll Down
+        - action: Gun 1
+          default: "1"
+        - action: Gun 2
+          default: "2"
+        - action: Gun 3
+          default: "3"
+        - action: Gun 4
+          default: "4"
+        - action: Gun Wheel (Hold)
+          default: M3
+        - action: Use Left Action Skill Point
+          default: M1
+        - action: Use Right Action Skill Point
+          default: M2
+        - action: Give Up (Fight For Your Life)
+          default: E
+
+      communication:
+        - action: Ping
+          default: M3
+        - action: ECHO Location
+          default: Z
+        - action: Push to Talk
+          default: Caps
+
+      common:
+        - action: Open ECHO Menu
+          default: TAB
+        - action: Open Inventory
+          default: I
+        - action: Open Mission Log
+          default: J
+        - action: Open Map
+          default: M
+        - action: Open Skills
+          default: K
+        - action: Primary Use
+          default: E
+        - action: Secondary Use
+          default: Q
+        - action: Take as Junk
+          default: Q
+
+      vehicle:
+        - action: Summon Vehicle / Exit Vehicle
+          default: X
+        - action: Move Forward (Vehicle)
+          default: W
+        - action: Move Left (Vehicle)
+          default: A
+        - action: Move Back (Vehicle)
+          default: S
+        - action: Move Right (Vehicle)
+          default: D
+        - action: Exit Vehicle
+          default: E
+        - action: Boost (Vehicle)
+          default: LShift
+        - action: Fire Gun (Vehicle)
+          default: M1
+        - action: Zoom (Vehicle)
+          default: M2
+        - action: Next Gun (Vehicle)
+          default: Scroll Up
+        - action: Previous Gun (Vehicle)
+          default: Scroll Down
+        - action: Ping (Vehicle)
+          default: M3
+        - action: ECHO Location (Vehicle)
+          default: X
+        - action: Horn
+          default: F
+        - action: Gun 1 (Vehicle)
+          default: "1"
+        - action: Gun 2 (Vehicle)
+          default: "2"
+        - action: Jump / Powerslide
+          default: Space
+
+    configs:
+      - name: 5-Button Mouse
+        sections:
+          combat:
+            - action: Use Ordnance
+              remap: F
+            - action: Repkit
+              remap: Z
+            - action: Change Gun Mode
+              remap: Q
+            - action: Melee / Grapple
+              remap: M4
+            - action: Action Skill
+              remap: LAlt
+            - action: Gun Wheel (Hold)
+              remap: M5
+          communication:
+            - action: ECHO Location
+              remap: Caps
+            - action: Push to Talk
+              remap: T
+          common:
+            - action: Open Inventory
+              remap: "~"
+            - action: Secondary Use
+              remap: C
+            - action: Take as Junk
+              remap: C
+          vehicle:
+            - action: ECHO Location (Vehicle)
+              remap: Caps

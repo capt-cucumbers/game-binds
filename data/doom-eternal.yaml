@@ -1,0 +1,103 @@
+game: DOOM Eternal
+updated: 2026-08-19
+
+devices:
+  - name: Keyboard / Mouse
+    sections:
+      movement:
+        - action: Move Forward
+          default: W
+        - action: Move Backward
+          default: S
+        - action: Strafe Left
+          default: A
+        - action: Strafe Right
+          default: D
+        - action: Jump
+          default: Space
+        - action: Dash
+          default: LShift
+
+      combat_and_movement:
+        - action: Fire Weapon
+          default: M1
+        - action: Weapon Mod
+          default: M2
+        - action: Melee / Glory Kill
+          default: E / M4
+        - action: Chainsaw
+          default: C
+        - action: Equipment Launcher
+          default: LCtrl
+        - action: Flame Belch
+          default: R
+        - action: Crucible / Sentinel Hammer
+          default: V
+
+      change_weapon:
+        - action: Switch Weapon
+          default: Q / M5
+        - action: Switch Weapon Mod
+          default: F
+        - action: Switch Equipment
+          default: G
+        - action: Next Weapon
+          default: Scroll Up
+        - action: Previous Weapon
+          default: Scroll Down
+        - action: Combat Shotgun
+          default: "1"
+        - action: Heavy Cannon
+          default: "2"
+        - action: Plasma Rifle
+          default: "3"
+        - action: Rocket Launcher
+          default: "4"
+        - action: Super Shotgun
+          default: "5"
+        - action: Ballista
+          default: "6"
+        - action: Chaingun
+          default: "7"
+        - action: BFG-9000 / Unmaker
+          default: "8"
+
+      misc:
+        - action: Dossier / Text Chat
+          default: TAB
+        - action: Mission Information (Ping / Objective)
+          default: LAlt
+        - action: Voice Chat (Push-to-Talk)
+          default: B
+
+    configs:
+      - name: 5-Button Mouse
+        notes:
+          - No Reload — Map R to Switch Equipment
+          - No Crouch — Map LCtrl to Crucible / Sentinel Hammer
+        sections:
+          combat_and_movement:
+            - action: Melee / Glory Kill
+              remap: M4
+            - action: Chainsaw
+              remap: C / LAlt
+            - action: Equipment Launcher
+              remap: F
+            - action: Flame Belch
+              remap: E
+            - action: Crucible / Sentinel Hammer
+              remap: LCtrl
+          change_weapon:
+            - action: Switch Weapon
+              remap: M5
+            - action: Switch Weapon Mod
+              remap: Q
+            - action: Switch Equipment
+              remap: R
+            - action: BFG-9000 / Unmaker
+              remap: 8 / V
+          misc:
+            - action: Mission Information (Ping / Objective)
+              remap: M3
+            - action: Voice Chat (Push-to-Talk)
+              remap: T
